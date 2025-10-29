@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/output.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-container">
+   
+  <!-- Header -->
+  <header class="flex justify-between items-center max-w-6xl mx-auto py-8 px-6 bg-[#0D0D0D]">
+    <div class="text-2xl font-bold ">
+        <img src="./imgs/finsweet-logo.png" alt="shortly logo">
+    </div>
+    <nav class="hidden md:flex gap-6 text-[#fff] text-sm">
+        <a href="#" class="hover:text-[#FFFFFF]">Home</a>
+        <a href="#" class="hover:text-[#FFFFFF]"> About us</a>
+        <a href="#" class="hover:text-[#FFFFFF]">Sermon</a>
+        <a href="#" class="hover:text-[#FFFFFF]">Blog</a>
+    </nav>
+    <div class="hidden md:flex gap-4 text-sm">
+      <button class="bg-[#FFD2A4] hover:bg-cyan-300 text-white px-5 py-2 rounded-full">
+        <a target="_blank" href="index.html">Contact us</a>
+      </button>
+    </div>
+
+<!-- BURGER MENU (Mobile) -->
+ 
+    <input type="checkbox" id="menu-toggle" class="hidden peer">
+    <label for="menu-toggle" class="md:hidden cursor-pointer z-50">
+      <div class="w-7 h-1 bg-gray-800 mb-1"></div>
+      <div class="w-7 h-1 bg-gray-800 mb-1"></div>
+      <div class="w-7 h-1 bg-gray-800"></div>
+    </label>
+
+    <!-- SIDEBAR MENU -->
+    <div class="fixed top-0 right-0 h-full w-64 bg-violet-900 text-white flex flex-col items-center justify-center gap-6 
+         transform translate-x-full peer-checked:translate-x-0 transition-transform duration-300 md:hidden z-40">
+      <a href="#" class="text-lg hover:text-cyan-400">Home</a>
+      <a href="#" class="text-lg hover:text-cyan-400">About us</a>
+      <a href="#" class="text-lg hover:text-cyan-400">Sermon</a>
+      <a href="#" class="text-lg hover:text-cyan-400">Blog</a>
+      <div class="w-3/4 h-px bg-gray-500"></div>
+      <a href="#" class="bg-[#2BD0D0] text-white px-4 py-2 rounded-full hover:bg-cyan-500">Contact us</a>
+    </div>
+  </header>
+  <footer class="footer sm:footer-horizontal bg-[#1C1D28] text-base-content p-10">
+   <div class="container contact-us__container">
+        <img class="contact-us__img" src="./imgs/finsweet-logo2.png" alt="" aria-hidden="true" width="140" height="28.35">
+        <div class="contact-us__content-form-wrapper">
+          <div class="contact-us__content">
+            <div class="text-[#FFD0A0]"> 
+               <ul>
+              <li class="text-[#FFD0A0]">
+                © Copyright Finsweet 2022
+              </li class="text-[#FFD0A0]">
+              <li class="text-[#FFD0A0]">
+                (480) 555-0103
+              </li class="text-[#FFD0A0]">
+              <li class="text-[#FFD0A0]">
+                4517 Washington Ave. 
+              </li class="text-[#FFD0A0]">
+              <li class="text-[#FFD0A0]">
+                finsweet@example.com
+              </li class="text-[#FFD0A0]">
+            </ul>
+          </div>
+          
+            
+            <div class="text-[#FFD0A0]">
+             <ul>
+             <li class="text-[#FFD0A0]">
+                Quicklinks
+              </li class="text-[#FFD0A0]">
+              <li class="text-[#FFD0A0]">
+                About us
+              </li class="text-[#FFD0A0]">
+              <li class="text-[#FFD0A0]">
+                Sermons
+              </li class="text-[#FFD0A0]">
+              <li class="text-[#FFD0A0]">
+                Events
+              </li class="text-[#FFD0A0]">
+              <li class="text-[#FFD0A0]">
+                Blog
+              </li class="text-[#FFD0A0]">
+              </ul> 
+            </div>
+          <div class="#FFD0A0">
+            <h3>Connect </h3>
+            <nav>
+              <a href="#"></a>
+              <a href="#"></a>
+              <a href="#"></a>
+            </nav>
+          </div>
+          </div>
+          <!-- FORM  -->
+          <form class="form text-[#FFFFFF]" action="https://echo.htmlacademy.ru" target="_blank" method="POST">
+            <div class="form__inner">
+
+
+<input class="form__input text-[#FFFFFF]" type="email" pattern="^([a-z0-9_\.-]+)@([\da-z\.-]+)\.([a-z\.]{2,6})$" placeholder="Enter Your E-mail" name="email" aria-label="Enter Your E-mail" required>
+               <button class="bg-[#FFD2A4] hover:bg-cyan-300 text-white px-5 py-2 rounded-full">Subscribe</button>
+            </div>
+          </form>
+        </div>
+      </div>
+</footer> 
+</body>
+</html>
